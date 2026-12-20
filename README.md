@@ -145,4 +145,4 @@ EvolvingLoop/
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE).
